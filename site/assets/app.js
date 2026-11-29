@@ -7,7 +7,24 @@ const PLATFORM_ICONS = {
  iOS:'<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#d77bfa" d="M22.7 17.1c0-3 2.4-4.5 2.5-4.6a5.4 5.4 0 0 0-4.3-2.3c-1.8-.2-3.5 1-4.4 1-.9 0-2.3-1-3.8-1a5.7 5.7 0 0 0-4.8 2.9c-2.1 3.6-.5 8.8 1.5 11.7 1 1.4 2.1 3 3.6 2.9 1.4-.1 2-1 3.8-1s2.3 1 3.8 1c1.6 0 2.5-1.4 3.5-2.8a12 12 0 0 0 1.6-3.3 5.1 5.1 0 0 1-3-4.5ZM19.8 8.3A5.3 5.3 0 0 0 21 4.5a5.5 5.5 0 0 0-3.5 1.8 5 5 0 0 0-1.2 3.6 4.6 4.6 0 0 0 3.5-1.6Z"/></svg>',
  macOS:'<svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="4" width="26" height="24" rx="6" fill="#a9d7ff"/><path fill="#eaf6ff" d="M16 4h7a6 6 0 0 1 6 6v12a6 6 0 0 1-6 6h-7Z"/><path fill="#4386c9" d="M3 16h13v12H9a6 6 0 0 1-6-6Z"/><path fill="#fff" d="M10 10h2v2h-2Zm10 0h2v2h-2Zm-8 5h8v2h-8Zm-1 6h10v2H11Z"/></svg>'
 };
-const CATEGORY_ICONS = { Development:"⌘",Utilities:"◈",Downloads:"⇩","File sharing":"⇄",Security:"⬡",Browsers:"◎",Communication:"◌",Weather:"☼",Maps:"⌖",Photos:"▧",Personalization:"✧",Music:"♫",Productivity:"✎",Audio:"◖",Video:"▷",System:"⚙" };
+const CATEGORY_ICONS = {
+  Development: "💻",
+  Utilities: "🛠️",
+  Downloads: "📥",
+  "File sharing": "📡",
+  Security: "🔐",
+  Browsers: "🌐",
+  Communication: "💬",
+  Weather: "🌤️",
+  Maps: "🗺️",
+  Photos: "🖼️",
+  Personalization: "🎨",
+  Music: "🎵",
+  Productivity: "📝",
+  Audio: "🎙️",
+  Video: "🎬",
+  System: "⚙️",
+};
 const platformIcon = (name) => PLATFORM_ICONS[name] || '<span class="generic-platform-icon">▣</span>';
 
 function escapeHtml(value) {
@@ -24,23 +41,52 @@ function safeUrl(value) {
   } catch { return "#"; }
 }
 
+function groupApps(entries) {
+  const map = new Map();
+  for (const entry of entries) {
+    let group = map.get(entry.name);
+    if (!group) {
+      group = {
+        name: entry.name,
+        emoji: entry.emoji,
+        logo: entry.logo,
+        description: entry.description,
+        category: entry.category,
+        repository: entry.repository,
+        variants: [],
+      };
+      map.set(entry.name, group);
+    }
+    group.variants.push(entry);
+  }
+  return [...map.values()];
+}
+
+function renderIcon(app) {
+  const emoji = escapeHtml(app.emoji || "📦");
+  return app.logo
+    ? `<img class="app-logo" src="${escapeHtml(app.logo)}" alt="" loading="lazy" data-emoji="${emoji}" onerror="this.replaceWith(document.createTextNode(this.dataset.emoji))">`
+    : emoji;
+}
+
 function render() {
   const query = $("search").value.trim().toLocaleLowerCase();
-  const filtered = state.apps.filter((app) => {
+  const list = state.groupedApps || [];
+  const filtered = list.filter((app) => {
     const text = `${app.name} ${app.description} ${app.repository}`.toLocaleLowerCase();
     return (!query || text.includes(query))
       && (state.category === "all" || app.category === state.category)
-      && (!state.platforms.size || state.platforms.has(app.platform));
+      && (!state.platforms.size || app.variants.some((v) => state.platforms.has(v.platform)));
   });
-  $("results-count").textContent = `${filtered.length} of ${state.apps.length} app/platform entries`;
+  $("results-count").textContent = `${filtered.length} of ${list.length} apps`;
   $("catalog-total").textContent = filtered.length;
   $("apps").innerHTML = filtered.map((app, index) => `
-    <article class="app-card" data-app-index="${state.apps.indexOf(app)}" tabindex="0" role="button" aria-label="View ${escapeHtml(app.name)} details" style="--card-index:${Math.min(index, 11)}">
-      <div class="card-glow"></div><div class="card-top"><span class="app-icon" aria-hidden="true">${escapeHtml(app.emoji || "📦")}</span><span class="platform">${platformIcon(app.platform)} ${escapeHtml(app.platform)}</span></div>
+    <article class="app-card" data-app-index="${list.indexOf(app)}" tabindex="0" role="button" aria-label="View ${escapeHtml(app.name)} details" style="--card-index:${Math.min(index, 11)}">
+      <div class="card-glow"></div><div class="card-top"><span class="app-icon" aria-hidden="true">${renderIcon(app)}</span><div class="platform-pills">${app.variants.map((v) => `<span class="platform">${platformIcon(v.platform)} ${escapeHtml(v.platform)}</span>`).join("")}</div></div>
       <div class="card-title-row"><h3>${escapeHtml(app.name)}</h3><span class="card-arrow" aria-hidden="true"></span></div>
       <p class="description">${escapeHtml(app.description || "No description available.")}</p>
-      <div class="card-bottom"><span class="category-tag">${escapeHtml(app.category || "Other")}</span><span class="version-tag">v${escapeHtml(app.version || "—")}</span></div>
-      <div class="card-hint"><span>View details & downloads</span><span aria-hidden="true">→</span></div>
+      <div class="card-bottom"><span class="category-tag">${escapeHtml(app.category || "Other")}</span><span class="version-tag">v${escapeHtml(app.variants[0]?.version || "—")}</span></div>
+      <div class="card-hint"><span>View details & downloads</span></div>
     </article>`).join("");
   $("apps").setAttribute("aria-busy", "false");
   $("message").textContent = filtered.length ? "" : "No applications match your filters. Try another search.";
@@ -102,20 +148,82 @@ function initFilters() {
 
 function openDetails(app) {
   if (!app) return;
-  const downloads = Array.isArray(app.downloads) ? app.downloads : [];
+  const variants = Array.isArray(app.variants) ? app.variants : [app];
   const repository = typeof app.repository === "string" && /^[\w.-]+\/[\w.-]+$/.test(app.repository) ? app.repository : "";
+  const totalFiles = variants.reduce((sum, v) => sum + (Array.isArray(v.downloads) ? v.downloads.length : 0), 0);
   $("dialog-content").innerHTML = `
-    <div class="dialog-kicker">${platformIcon(app.platform)} ${escapeHtml(app.platform)} · ${escapeHtml(app.category || "Other")}</div>
-    <div class="dialog-app-icon">${escapeHtml(app.emoji || "📦")}</div><h2 id="dialog-title">${escapeHtml(app.name)}</h2>
-    <p class="dialog-description">${escapeHtml(app.description || "No description available.")}</p>
-    <div class="dialog-meta"><span>Latest version</span><strong>v${escapeHtml(app.version || "—")}</strong></div>
-    <div class="dialog-download-heading"><h3>Available downloads</h3><span>${downloads.length} files</span></div>
-    <div class="dialog-downloads">${downloads.map((asset) => {
-      const url = safeUrl(asset.url);
-      return url === "#" ? `<span class="dialog-download unavailable">${escapeHtml(asset.name)} <small>Unavailable</small></span>`
-        : `<a class="dialog-download" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer"><span>⇩</span><span class="dialog-file-name">${escapeHtml(asset.name)}</span></a>`;
-    }).join("") || '<p class="dialog-empty">No published downloads for this platform yet.</p>'}</div>
-    ${repository ? `<a class="source-link" href="https://github.com/${escapeHtml(repository)}" target="_blank" rel="noopener noreferrer">View source repository</a>` : ""}`;
+    <div class="modal-layout">
+      <aside class="modal-sidebar">
+        <div class="dialog-app-icon">${renderIcon(app)}</div>
+        <h2 id="dialog-title">${escapeHtml(app.name)}</h2>
+        <p class="dialog-description">${escapeHtml(app.description || "No description available.")}</p>
+        <div class="modal-badges">
+          <div class="modal-badge"><span>${CATEGORY_ICONS[app.category] || "📦"}</span><span>${escapeHtml(app.category || "Other")}</span></div>
+          <div class="modal-badge"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg><span>${variants.length} platform${variants.length === 1 ? "" : "s"}</span></div>
+          ${repository ? `<a class="modal-badge modal-badge-link" href="https://github.com/${escapeHtml(repository)}" target="_blank" rel="noopener noreferrer"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg><span>GitHub Repository</span></a>` : ""}
+        </div>
+      </aside>
+      <div class="modal-main">
+        <div class="modal-main-header">
+          <div>
+            <h3>Available Downloads</h3>
+            <span class="modal-subtitle">${totalFiles} file${totalFiles === 1 ? "" : "s"} across ${variants.length} platform${variants.length === 1 ? "" : "s"}</span>
+          </div>
+          <label class="modal-search">
+            <input id="dialog-search" type="search" placeholder="Search downloads..." autocomplete="off">
+          </label>
+        </div>
+        <div class="dialog-variants" id="dialog-variants">${variants.map((variant, idx) => {
+          const downloads = Array.isArray(variant.downloads) ? variant.downloads : [];
+          const pClass = `platform-${variant.platform.toLowerCase()}`;
+          return `
+            <details class="variant-accordion ${pClass}" ${idx < 2 ? "open" : ""}>
+              <summary class="variant-summary">
+                <span class="variant-title">${platformIcon(variant.platform)} <strong>${escapeHtml(variant.platform)}</strong></span>
+                <span class="variant-right">
+                  <span class="variant-version">v${escapeHtml(variant.version || "—")}</span>
+                  <span class="variant-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+                </span>
+              </summary>
+              <div class="dialog-downloads">${downloads.map((asset) => {
+                const url = safeUrl(asset.url);
+                if (url === "#") {
+                  return `<div class="dialog-download unavailable"><span class="dialog-file-name">${escapeHtml(asset.name)}</span><small>Unavailable</small></div>`;
+                }
+                return `
+                  <div class="dialog-download" data-file-name="${escapeHtml(asset.name.toLowerCase())}">
+                    <span class="dl-icon" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></span>
+                    <span class="dialog-file-name">${escapeHtml(asset.name)}</span>
+                    <button type="button" class="copy-link-btn" data-copy-url="${escapeHtml(url)}" title="Copy download link" aria-label="Copy download link">⧉</button>
+                    <a class="dl-btn" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">⇩ Download</a>
+                  </div>`;
+              }).join("") || '<p class="dialog-empty">No published downloads for this platform yet.</p>'}</div>
+            </details>`;
+        }).join("")}</div>
+      </div>
+    </div>`;
+
+  const searchInput = $("dialog-search");
+  if (searchInput) {
+    searchInput.addEventListener("input", () => {
+      const q = searchInput.value.trim().toLowerCase();
+      $("dialog-variants").querySelectorAll(".dialog-download[data-file-name]").forEach((row) => {
+        row.hidden = Boolean(q && !row.dataset.fileName.includes(q));
+      });
+    });
+  }
+  $("dialog-variants").querySelectorAll(".copy-link-btn").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.copyUrl);
+        btn.textContent = "✓";
+        setTimeout(() => { btn.textContent = "⧉"; }, 1200);
+      } catch {
+        btn.textContent = "!";
+      }
+    });
+  });
+
   if (!$("app-dialog").open) $("app-dialog").showModal();
 }
 
@@ -124,7 +232,7 @@ function initInteractions() {
   cards.addEventListener("click", (event) => {
     if (event.target.closest("a")) return;
     const card = event.target.closest(".app-card");
-    if (card) openDetails(state.apps[Number(card.dataset.appIndex)]);
+    if (card) openDetails(state.groupedApps[Number(card.dataset.appIndex)]);
   });
   cards.addEventListener("keydown", (event) => {
     if ((event.key !== "Enter" && event.key !== " ") || !event.target.matches(".app-card")) return;
@@ -181,6 +289,7 @@ async function init() {
     if (!response.ok) throw new Error(`Catalog request failed (${response.status})`);
     state.apps = await response.json();
     if (!Array.isArray(state.apps)) throw new Error("Catalog format is invalid");
+    state.groupedApps = groupApps(state.apps);
     const categoryEl = $("category");
     if (categoryEl) {
       for (const item of [...new Set(state.apps.map((app) => app.category))].sort()) categoryEl.add(new Option(item, item));
