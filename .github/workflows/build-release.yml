@@ -146,7 +146,9 @@ jobs:
           test -n "$TELEGRAM_CHAT_ID" || { echo "TELEGRAM_CHAT_ID is missing"; exit 1; }
 
           python3 - <<'PY'
+          import html
           import json
+          from collections import defaultdict
           from pathlib import Path
 
           apps = json.loads(Path("apps.json").read_text(encoding="utf-8"))
@@ -155,28 +157,45 @@ jobs:
               for app in apps
               if app.get("enabled", True)
           }
-          updates = []
+          grouped = defaultdict(list)
           for line in Path("updated-apps.txt").read_text(encoding="utf-8").splitlines():
               if not line.strip():
                   continue
               app, separator, versions = line.partition(": ")
               if not separator or not app.strip() or not versions.strip():
                   raise ValueError(f"Invalid update entry: {line!r}")
-              updates.append(f"{emojis.get(app, '📦')} {app} | {versions}")
+              emoji = emojis.get(app, "📦")
+              for part in versions.split(", "):
+                  platform, _, ver = part.strip().partition(" ")
+                  grouped[platform or "Other"].append(
+                      f"• {emoji} <b>{html.escape(app)}</b> <code>{html.escape(ver)}</code>"
+                  )
 
-          if not updates:
+          if not grouped:
               raise SystemExit("Update summary is empty")
 
-          message = (
-              "🆕 New Update Available!\n\n"
-              + "\n".join(updates)
-              + "\n\n⬇️ Download:\n"
-              + "https://darkstar085.github.io/app-updater/\n"
-          )
+          platform_labels = {
+              "Android": "📱 <b>Android</b>",
+              "Windows": "🪟 <b>Windows</b>",
+              "Linux": "🐧 <b>Linux</b>",
+              "macOS": "🍎 <b>macOS</b>",
+              "iOS": "📱 <b>iOS</b>",
+          }
+          sections = []
+          for platform in ["Android", "Windows", "Linux", "macOS", "iOS", *grouped]:
+              if platform not in grouped:
+                  continue
+              items = grouped.pop(platform)
+              header = platform_labels.get(platform, f"📦 <b>{html.escape(platform)}</b>")
+              sections.append(header + "\n" + "\n".join(items))
+
+          message = "⚡ <b>New Builds Published</b>\n\n" + "\n\n".join(sections)
           Path("telegram-message.txt").write_text(message, encoding="utf-8")
           PY
 
           curl --fail --silent --show-error --retry 3 \
             "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
             --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" \
-            --data-urlencode "text@telegram-message.txt"
+            --data-urlencode "parse_mode=HTML" \
+            --data-urlencode "text@telegram-message.txt" \
+            --data-urlencode 'reply_markup={"inline_keyboard":[[{"text":"📥 Open App Updater","url":"https://darkstar085.github.io/app-updater/"}]]}'
