@@ -149,9 +149,34 @@
   "DuckDuckGo": {
     "Android": {
       "assets": [
-        "DuckDuckGo_v5.304.0.apk"
+        "DuckDuckGo_v5.305.0.apk"
       ],
-      "version": "5.304.0"
+      "version": "5.305.0"
+    }
+  },
+  "Filee": {
+    "Linux": {
+      "assets": [
+        "Filee_v2.5.0_Filee-2.5.0-linux-arm64.tar.gz",
+        "Filee_v2.5.0_Filee-2.5.0-linux-x64.tar.gz"
+      ],
+      "version": "2.5.0"
+    },
+    "Windows": {
+      "assets": [
+        "Filee_v2.5.0_Filee-2.5.0-win-Portable.zip",
+        "Filee_v2.5.0_Filee-2.5.0-win-Setup.exe",
+        "Filee_v2.5.0_Filee-2.5.0-win-arm64-Portable.zip",
+        "Filee_v2.5.0_Filee-2.5.0-win-arm64-Setup.exe"
+      ],
+      "version": "2.5.0"
+    },
+    "macOS": {
+      "assets": [
+        "Filee_v2.5.0_Filee-2.5.0-osx-arm64.dmg",
+        "Filee_v2.5.0_Filee-2.5.0-osx-x64.dmg"
+      ],
+      "version": "2.5.0"
     }
   },
   "Flip2DND": {
@@ -237,28 +262,28 @@
   "Kudu": {
     "Linux": {
       "assets": [
-        "Kudu_v3.13.0_Kudu-3.13.0-amd64.deb",
-        "Kudu_v3.13.0_Kudu-3.13.0-arm64.deb",
-        "Kudu_v3.13.0_Kudu-arm64.AppImage",
-        "Kudu_v3.13.0_Kudu-x86_64.AppImage"
+        "Kudu_v3.15.0_Kudu-3.15.0-amd64.deb",
+        "Kudu_v3.15.0_Kudu-3.15.0-arm64.deb",
+        "Kudu_v3.15.0_Kudu-arm64.AppImage",
+        "Kudu_v3.15.0_Kudu-x86_64.AppImage"
       ],
-      "version": "3.13.0"
+      "version": "3.15.0"
     },
     "Windows": {
       "assets": [
-        "Kudu_v3.13.0_Kudu-Portable-3.13.0-arm64.exe",
-        "Kudu_v3.13.0_Kudu-Portable-3.13.0.exe",
-        "Kudu_v3.13.0_Kudu-Setup-3.13.0-arm64.exe",
-        "Kudu_v3.13.0_Kudu-Setup-3.13.0.exe"
+        "Kudu_v3.15.0_Kudu-Portable-3.15.0-arm64.exe",
+        "Kudu_v3.15.0_Kudu-Portable-3.15.0.exe",
+        "Kudu_v3.15.0_Kudu-Setup-3.15.0-arm64.exe",
+        "Kudu_v3.15.0_Kudu-Setup-3.15.0.exe"
       ],
-      "version": "3.13.0"
+      "version": "3.15.0"
     },
     "macOS": {
       "assets": [
-        "Kudu_v3.13.0_Kudu-3.13.0-arm64.dmg",
-        "Kudu_v3.13.0_Kudu-3.13.0-x64.dmg"
+        "Kudu_v3.15.0_Kudu-3.15.0-arm64.dmg",
+        "Kudu_v3.15.0_Kudu-3.15.0-x64.dmg"
       ],
-      "version": "3.13.0"
+      "version": "3.15.0"
     }
   },
   "LTECleanerFOSS": {
@@ -288,35 +313,37 @@
   "LocalSend": {
     "Android": {
       "assets": [
-        "LocalSend_v1.18.2.apk"
+        "LocalSend_v1.19.0.apk"
       ],
-      "version": "1.18.2"
+      "version": "1.19.0"
     },
     "Linux": {
       "assets": [
-        "LocalSend_v1.18.2_LocalSend-1.18.2-linux-arm-64.deb",
-        "LocalSend_v1.18.2_LocalSend-1.18.2-linux-arm-64.tar.gz",
-        "LocalSend_v1.18.2_LocalSend-1.18.2-linux-x86-64.AppImage",
-        "LocalSend_v1.18.2_LocalSend-1.18.2-linux-x86-64.deb",
-        "LocalSend_v1.18.2_LocalSend-1.18.2-linux-x86-64.tar.gz",
-        "LocalSend_v1.18.2_LocalSend-CLI-1.18.2-linux-arm-64.tar.gz",
-        "LocalSend_v1.18.2_LocalSend-CLI-1.18.2-linux-x86-64.tar.gz"
+        "LocalSend_v1.19.0_LocalSend-1.19.0-linux-arm-64.deb",
+        "LocalSend_v1.19.0_LocalSend-1.19.0-linux-arm-64.tar.gz",
+        "LocalSend_v1.19.0_LocalSend-1.19.0-linux-x86-64.AppImage",
+        "LocalSend_v1.19.0_LocalSend-1.19.0-linux-x86-64.deb",
+        "LocalSend_v1.19.0_LocalSend-1.19.0-linux-x86-64.tar.gz",
+        "LocalSend_v1.19.0_LocalSend-CLI-1.19.0-linux-arm-64-musl.tar.gz",
+        "LocalSend_v1.19.0_LocalSend-CLI-1.19.0-linux-arm-64.tar.gz",
+        "LocalSend_v1.19.0_LocalSend-CLI-1.19.0-linux-x86-64-musl.tar.gz",
+        "LocalSend_v1.19.0_LocalSend-CLI-1.19.0-linux-x86-64.tar.gz"
       ],
-      "version": "1.18.2"
+      "version": "1.19.0"
     },
     "Windows": {
       "assets": [
-        "LocalSend_v1.18.2_LocalSend-1.18.2-windows-arm-64.zip",
-        "LocalSend_v1.18.2_LocalSend-1.18.2-windows-x86-64.exe",
-        "LocalSend_v1.18.2_LocalSend-CLI-1.18.2-windows-x86-64.exe"
+        "LocalSend_v1.19.0_LocalSend-1.19.0-windows-arm-64.zip",
+        "LocalSend_v1.19.0_LocalSend-1.19.0-windows-x86-64.exe",
+        "LocalSend_v1.19.0_LocalSend-CLI-1.19.0-windows-x86-64.exe"
       ],
-      "version": "1.18.2"
+      "version": "1.19.0"
     },
     "macOS": {
       "assets": [
-        "LocalSend_v1.18.2_LocalSend-1.18.2.dmg"
+        "LocalSend_v1.19.0_LocalSend-1.19.0.dmg"
       ],
-      "version": "1.18.2"
+      "version": "1.19.0"
     }
   },
   "Magisk": {
@@ -330,9 +357,33 @@
   "MicroG_RE": {
     "Android": {
       "assets": [
-        "MicroG_RE_v7.3.2.apk"
+        "MicroG_RE_v7.4.0.apk"
       ],
-      "version": "7.3.2"
+      "version": "7.4.0"
+    }
+  },
+  "MisterDownloadManager": {
+    "Linux": {
+      "assets": [
+        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-linux-x86_64.AppImage",
+        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-linux-x86_64.deb",
+        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-linux-x86_64.rpm"
+      ],
+      "version": "0.5.2"
+    },
+    "Windows": {
+      "assets": [
+        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-portable.zip",
+        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-setup.exe"
+      ],
+      "version": "0.5.2"
+    },
+    "macOS": {
+      "assets": [
+        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-macos-arm64-experimental.dmg",
+        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-macos-x86_64-experimental.dmg"
+      ],
+      "version": "0.5.2"
     }
   },
   "MoeList": {
@@ -354,31 +405,31 @@
   "Mornye": {
     "Android": {
       "assets": [
-        "Mornye_v5.4.0.apk"
+        "Mornye_v5.4.5.apk"
       ],
-      "version": "5.4.0"
+      "version": "5.4.5"
     },
     "iOS": {
       "assets": [
-        "Mornye_v5.4.0_Mornye-v5.4.0-ios-unsigned.ipa"
+        "Mornye_v5.4.5_Mornye-v5.4.5-ios-unsigned.ipa"
       ],
-      "version": "5.4.0"
+      "version": "5.4.5"
     }
   },
   "Morphe_Manager": {
     "Android": {
       "assets": [
-        "Morphe_Manager_v2.7.0.apk"
+        "Morphe_Manager_v2.8.0.apk"
       ],
-      "version": "2.7.0"
+      "version": "2.8.0"
     }
   },
   "Morphe_MicroG": {
     "Android": {
       "assets": [
-        "Morphe_MicroG_v7.3.2.apk"
+        "Morphe_MicroG_v7.4.0.apk"
       ],
-      "version": "7.3.2"
+      "version": "7.4.0"
     }
   },
   "Morphe_YTMusic": {
@@ -408,9 +459,9 @@
   "NopeRemote": {
     "Android": {
       "assets": [
-        "NopeRemote_v2.6.apk"
+        "NopeRemote_v2.7.apk"
       ],
-      "version": "2.6"
+      "version": "2.7"
     }
   },
   "Omni": {
@@ -453,6 +504,14 @@
       "version": "0.7.5-beta"
     }
   },
+  "Playora": {
+    "Android": {
+      "assets": [
+        "Playora_v1.2.1.apk"
+      ],
+      "version": "1.2.1"
+    }
+  },
   "PrismFileExplorer": {
     "Android": {
       "assets": [
@@ -491,6 +550,27 @@
       "version": "5.2.2"
     }
   },
+  "Recordly": {
+    "Linux": {
+      "assets": [
+        "Recordly_v1.4.0_Recordly-linux-x64.AppImage"
+      ],
+      "version": "1.4.0"
+    },
+    "Windows": {
+      "assets": [
+        "Recordly_v1.4.0_Recordly-windows-x64.exe"
+      ],
+      "version": "1.4.0"
+    },
+    "macOS": {
+      "assets": [
+        "Recordly_v1.4.0_Recordly-arm64.dmg",
+        "Recordly_v1.4.0_Recordly-x64.dmg"
+      ],
+      "version": "1.4.0"
+    }
+  },
   "RetroMusicPlayer": {
     "Android": {
       "assets": [
@@ -518,28 +598,28 @@
   "SimpMusic": {
     "Android": {
       "assets": [
-        "SimpMusic_v2.6.0.apk"
+        "SimpMusic_v2.7.0.apk"
       ],
-      "version": "2.6.0"
+      "version": "2.7.0"
     },
     "Linux": {
       "assets": [
-        "SimpMusic_v2.6.0_SimpMusic-x86_64.AppImage"
+        "SimpMusic_v2.7.0_SimpMusic-x86_64.AppImage"
       ],
-      "version": "2.6.0"
+      "version": "2.7.0"
     },
     "Windows": {
       "assets": [
-        "SimpMusic_v2.6.0_SimpMusic-Windows-installer.zip"
+        "SimpMusic_v2.7.0_SimpMusic-Windows-installer.zip"
       ],
-      "version": "2.6.0"
+      "version": "2.7.0"
     },
     "macOS": {
       "assets": [
-        "SimpMusic_v2.6.0_SimpMusic-2.6.0-mac-aarch64.dmg",
-        "SimpMusic_v2.6.0_SimpMusic-2.6.0-mac-amd64.dmg"
+        "SimpMusic_v2.7.0_SimpMusic-2.7.0-mac-aarch64.dmg",
+        "SimpMusic_v2.7.0_SimpMusic-2.7.0-mac-amd64.dmg"
       ],
-      "version": "2.6.0"
+      "version": "2.7.0"
     }
   },
   "Sonora": {
@@ -598,6 +678,20 @@
       "version": "12.41.0-prod.01"
     }
   },
+  "Ventoy": {
+    "Linux": {
+      "assets": [
+        "Ventoy_v1.1.18_ventoy-1.1.18-linux.tar.gz"
+      ],
+      "version": "1.1.18"
+    },
+    "Windows": {
+      "assets": [
+        "Ventoy_v1.1.18_ventoy-1.1.18-windows.zip"
+      ],
+      "version": "1.1.18"
+    }
+  },
   "VisualCodeSpace": {
     "Android": {
       "assets": [
@@ -620,6 +714,15 @@
         "WeatherMaster_v3.11.0.apk"
       ],
       "version": "3.11.0"
+    }
+  },
+  "WinMemoryCleaner": {
+    "Windows": {
+      "assets": [
+        "WinMemoryCleaner_v3.0.8_WinMemoryCleaner.exe",
+        "WinMemoryCleaner_v3.0.8_WinMemoryCleaner.zip"
+      ],
+      "version": "3.0.8"
     }
   },
   "XedEditor": {
