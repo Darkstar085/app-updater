@@ -20,8 +20,5 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v5
 
-      - name: Install GitHub CLI
-        run: sudo apt-get update && sudo apt-get install -y gh
-
       - name: Remove old workflow runs and caches
         run: python3 scripts/cleanup.py

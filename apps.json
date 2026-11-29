@@ -753,6 +753,7 @@
   {
     "name": "Ventoy",
     "repo": "ventoy/Ventoy",
+    "platform": "Windows",
     "pattern": "ventoy-*-windows.zip",
     "description": "A new bootable USB solution.",
     "emoji": "💾",

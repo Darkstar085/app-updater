@@ -35,6 +35,19 @@ CATEGORIES = {
     "Pixelplay": "Music", "PhonographPlus": "Music", "RetroMusicPlayer": "Music",
     "SpotiFLAC": "Music", "SimpMusic": "Music", "Symphony": "Music",
     "LibreTube": "Video", "Morphe_YouTube": "Video", "Morphe_YTMusic": "Music",
+    "Downly": "Downloads", "MisterDownloadManager": "Downloads",
+    "SpeedIndicator": "System", "Kudu": "System", "AmarokHider": "System",
+    "LTECleanerFOSS": "System", "MicroG_RE": "System", "Morphe_MicroG": "System",
+    "Morphe_Manager": "System", "Sdmaid": "System", "Ventoy": "System",
+    "WinMemoryCleaner": "System",
+    "Cherrygram": "Communication", "Momogram": "Communication",
+    "Nekogram": "Communication", "Twitter": "Communication",
+    "Florisboard": "Utilities", "Flip2DND": "Utilities", "Omni": "Utilities",
+    "PrismFileExplorer": "Utilities", "Filee": "Utilities",
+    "Mornye": "Music", "Sonora": "Music",
+    "LibreCuts": "Video", "Recordly": "Video", "Playora": "Video",
+    "Superiorwalls": "Personalization", "Wallora": "Personalization",
+    "MoeList": "Productivity",
 }
 
 
