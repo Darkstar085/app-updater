@@ -726,5 +726,127 @@
     "emoji": "🌄",
     "rename": null,
     "enabled": true
+  },
+  {
+    "name": "Recordly",
+    "repo": "webadderallorg/Recordly",
+    "pattern": "Recordly-windows-x64.exe",
+    "description": "Create polished demo videos without editing skills. Mac/Windows/Linux",
+    "emoji": "🎥",
+    "rename": null,
+    "enabled": true,
+    "additional_platforms": [
+      {
+        "platform": "Linux",
+        "patterns": [
+          "Recordly-linux-x64.AppImage"
+        ]
+      },
+      {
+        "platform": "macOS",
+        "patterns": [
+          "Recordly-*.dmg"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ventoy",
+    "repo": "ventoy/Ventoy",
+    "pattern": "ventoy-*-windows.zip",
+    "description": "A new bootable USB solution.",
+    "emoji": "💾",
+    "rename": null,
+    "enabled": true,
+    "additional_platforms": [
+      {
+        "platform": "Linux",
+        "patterns": [
+          "ventoy-*-linux.tar.gz"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Filee",
+    "repo": "KnifeLemon/Filee",
+    "pattern": "Filee-*-win-Setup.exe",
+    "description": "Free, open-source file converter. Convert 263 formats offline by drag & drop.",
+    "emoji": "🔄",
+    "rename": null,
+    "enabled": true,
+    "patterns": [
+      "Filee-*-win-Setup.exe",
+      "Filee-*-win-Portable.zip",
+      "Filee-*-win-arm64-Setup.exe",
+      "Filee-*-win-arm64-Portable.zip"
+    ],
+    "additional_platforms": [
+      {
+        "platform": "Linux",
+        "patterns": [
+          "Filee-*-linux-x64.tar.gz",
+          "Filee-*-linux-arm64.tar.gz"
+        ]
+      },
+      {
+        "platform": "macOS",
+        "patterns": [
+          "Filee-*-osx-arm64.dmg",
+          "Filee-*-osx-x64.dmg"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "MisterDownloadManager",
+    "repo": "anefzaoui/misterdownloadmanager",
+    "pattern": "MisterDownloadManager-*-setup.exe",
+    "description": "Open-source, clean-room download manager written in pure Rust for Windows, Mac, and Linux",
+    "emoji": "📥",
+    "rename": null,
+    "enabled": true,
+    "patterns": [
+      "MisterDownloadManager-*-setup.exe",
+      "MisterDownloadManager-*-portable.zip"
+    ],
+    "additional_platforms": [
+      {
+        "platform": "Linux",
+        "patterns": [
+          "MisterDownloadManager-*-linux-x86_64.AppImage",
+          "MisterDownloadManager-*-linux-x86_64.deb",
+          "MisterDownloadManager-*-linux-x86_64.rpm"
+        ]
+      },
+      {
+        "platform": "macOS",
+        "patterns": [
+          "MisterDownloadManager-*-macos-*.dmg"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "WinMemoryCleaner",
+    "repo": "IgorMundstein/WinMemoryCleaner",
+    "pattern": "WinMemoryCleaner.exe",
+    "description": "Free RAM cleaner using native Windows features to optimize memory areas.",
+    "emoji": "🧹",
+    "rename": null,
+    "enabled": true,
+    "patterns": [
+      "WinMemoryCleaner.exe",
+      "WinMemoryCleaner.zip"
+    ]
+  },
+  {
+    "name": "Playora",
+    "repo": "Darkstar085/Playora",
+    "pattern": "Playora_*.apk",
+    "description": "Android video player like old days MX player",
+    "emoji": "🎬",
+    "rename": null,
+    "enabled": true
   }
 ]
