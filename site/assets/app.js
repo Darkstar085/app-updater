@@ -237,7 +237,7 @@ function initInteractions() {
   cards.addEventListener("keydown", (event) => {
     if ((event.key !== "Enter" && event.key !== " ") || !event.target.matches(".app-card")) return;
     event.preventDefault();
-    openDetails(state.apps[Number(event.target.dataset.appIndex)]);
+    openDetails(state.groupedApps[Number(event.target.dataset.appIndex)]);
   });
   const dialog = $("app-dialog");
   document.querySelector(".dialog-close").addEventListener("click", () => dialog.close());

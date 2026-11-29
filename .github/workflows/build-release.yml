@@ -125,7 +125,7 @@ jobs:
         uses: actions/deploy-pages@v4
 
   notify-telegram:
-    needs: [build-release, deploy-pages]
+    needs: [ build-release, deploy-pages ]
     if: needs.build-release.outputs.has_updates == 'true'
     runs-on: ubuntu-latest
     env:
