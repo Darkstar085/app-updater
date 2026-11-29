@@ -191,12 +191,13 @@ def process_track(track: dict, old: dict, force: bool) -> dict | None:
     downloaded = download_track(track)
     if not downloaded:
         return None
-    info, _directory = downloaded
+    info, directory = downloaded
     release, source_files = info["release"], info["files"]
     version = asset_version(release, info["assets"])
     if track["platform"] == "Android":
         chosen = choose_apk(source_files, track["name"])
         if not chosen:
+            shutil.rmtree(directory, ignore_errors=True)
             return None
         source, apk_version = chosen
         version = apk_version or version
@@ -206,24 +207,27 @@ def process_track(track: dict, old: dict, force: bool) -> dict | None:
 
     if not version:
         print(f"⚠️ {track['name']} ({track['platform']}): no version found; skipping")
+        shutil.rmtree(directory, ignore_errors=True)
         return None
 
     previous = old_track_state(old, track)
     final_paths = []
+    for path in source_files:
+        if path not in selected:
+            path.unlink(missing_ok=True)
     for source in selected:
         if track["platform"] == "Android":
             filename = f"{track['name']}_v{version}.apk"
         else:
             filename = f"{track['name']}_v{version}_{source.name}"
-        final = ROOT / filename
+        final = directory / filename
         if source.resolve() != final.resolve():
-            shutil.copy2(source, final)
+            source.replace(final)
         final_paths.append(final)
 
     asset_names = [path.name for path in final_paths]
     if not force and previous.get("version") == version and previous.get("assets") == asset_names:
-        for path in final_paths:
-            path.unlink(missing_ok=True)
+        shutil.rmtree(directory, ignore_errors=True)
         print(f"{track['name']} ({track['platform']}) unchanged (v{version})")
         return None
 
@@ -286,74 +290,83 @@ def generate_metadata(updates: list[dict], old: dict) -> None:
     UPDATES_FILE.write_text("".join(f"{line}\n" for line in lines), encoding="utf-8")
     CAPTIONS_FILE.write_text("\n".join(captions) + ("\n" if captions else ""), encoding="utf-8")
 
-def publish(updates: list[dict], old: dict, state: dict, existing_releases: dict[str, bool]) -> None:
-    by_platform = {}
-    for update in updates:
-        by_platform.setdefault(update["track"]["platform"], []).append(update)
+def publish_track(update: dict, old: dict, existing_releases: dict[str, bool]) -> None:
+    track = update["track"]
+    platform = track["platform"]
+    tag = release_tag(platform)
+    if not existing_releases.get(platform, False):
+        config = PLATFORM_RELEASES[platform]
+        run([
+            "gh", "release", "create", tag,
+            "--title", config["title"],
+            "--notes", f"Latest published versions for {platform}.",
+        ])
+        existing_releases[platform] = True
 
-    for platform, config in PLATFORM_RELEASES.items():
-        tag = release_tag(platform)
-        platform_updates = by_platform.get(platform, [])
-        if not existing_releases.get(platform, False):
-            if not platform_updates:
-                continue
+    paths = [str(path) for path in update["files"]]
+    run(["gh", "release", "upload", tag, *paths, "--clobber"])
+
+    release = gh_api(f"repos/{REPOSITORY}/releases/tags/{tag}")
+    previous_names = old_track_state(old, track).get("assets", [])
+    current_names = set(update["assets"])
+    for asset in release.get("assets", []):
+        if asset.get("name") in previous_names and asset.get("name") not in current_names:
             run([
-                "gh", "release", "create", tag,
-                "--title", config["title"],
-                "--notes", f"Latest published versions for {platform}.",
+                "gh", "api", "--method", "DELETE",
+                f"repos/{REPOSITORY}/releases/assets/{asset['id']}",
             ])
 
-        if platform_updates:
-            paths = [str(path) for update in platform_updates for path in update["files"]]
-            run(["gh", "release", "upload", tag, *paths, "--clobber"])
 
-            release = gh_api(f"repos/{REPOSITORY}/releases/tags/{tag}")
-            for update in platform_updates:
-                track = update["track"]
-                previous_names = old_track_state(old, track).get("assets", [])
-                current_names = set(update["assets"])
-                for asset in release.get("assets", []):
-                    if asset.get("name") in previous_names and asset.get("name") not in current_names:
-                        run([
-                            "gh", "api", "--method", "DELETE",
-                            f"repos/{REPOSITORY}/releases/assets/{asset['id']}",
-                        ])
-
+def publish(state: dict, existing_releases: dict[str, bool]) -> None:
+    for platform, config in PLATFORM_RELEASES.items():
+        if not existing_releases.get(platform, False):
+            continue
         notes = ["Latest published versions:", ""]
         grouped = grouped_platform_versions(state, platform_filter=platform)
         for name in sorted(grouped, key=str.casefold):
             notes.append(f"- {name} | " + " | ".join(grouped[name]))
-        run(["gh", "release", "edit", tag, "--title", config["title"], "--notes", "\n".join(notes)])
-        print(f"Updated {platform} release ({tag})")
+        run(["gh", "release", "edit", release_tag(platform), "--title", config["title"], "--notes", "\n".join(notes)])
+        print(f"Updated {platform} release ({release_tag(platform)})")
 
 
 def main() -> None:
     print(f"Build started: {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC}")
+    shutil.rmtree(DOWNLOAD_DIR, ignore_errors=True)
     DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
-    old = json.loads(VERSIONS_FILE.read_text(encoding="utf-8")) if VERSIONS_FILE.exists() else {}
+    try:
+        old = json.loads(VERSIONS_FILE.read_text(encoding="utf-8")) if VERSIONS_FILE.exists() else {}
 
-    existing_releases = {}
-    for platform, config in PLATFORM_RELEASES.items():
-        check = run(["gh", "release", "view", config["tag"]], check=False)
-        existing_releases[platform] = check.returncode == 0
+        existing_releases = {}
+        for platform, config in PLATFORM_RELEASES.items():
+            check = run(["gh", "release", "view", config["tag"]], check=False)
+            existing_releases[platform] = check.returncode == 0
 
-    updates = []
-    state = json.loads(json.dumps(old))
-    for track in TRACKS:
-        platform_exists = existing_releases[track["platform"]]
-        update = process_track(track, old, force=not platform_exists)
-        if not update:
-            continue
-        state.setdefault(track["name"], {})[track["platform"]] = {
-            "version": update["version"],
-            "assets": update["assets"],
-        }
-        updates.append(update)
+        updates = []
+        state = json.loads(json.dumps(old))
+        for track in TRACKS:
+            platform_exists = existing_releases[track["platform"]]
+            update = process_track(track, old, force=not platform_exists)
+            if not update:
+                continue
+            try:
+                publish_track(update, old, existing_releases)
+            finally:
+                shutil.rmtree(
+                    DOWNLOAD_DIR / track["platform"].lower() / track["name"],
+                    ignore_errors=True,
+                )
+            state.setdefault(track["name"], {})[track["platform"]] = {
+                "version": update["version"],
+                "assets": update["assets"],
+            }
+            updates.append(update)
 
-    write_state(state)
-    generate_metadata(updates, old)
-    publish(updates, old, state, existing_releases)
-    print(f"Build completed: {len(updates)} app/platform update(s)")
+        write_state(state)
+        generate_metadata(updates, old)
+        publish(state, existing_releases)
+        print(f"Build completed: {len(updates)} app/platform update(s)")
+    finally:
+        shutil.rmtree(DOWNLOAD_DIR, ignore_errors=True)
 
 
 if __name__ == "__main__":
