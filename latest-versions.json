@@ -30,6 +30,14 @@
       "version": "1.11.4"
     }
   },
+  "Acode": {
+    "Android": {
+      "assets": [
+        "Acode_v1.13.8.apk"
+      ],
+      "version": "1.13.8"
+    }
+  },
   "Aegis": {
     "Android": {
       "assets": [
@@ -133,9 +141,9 @@
   "DeltaIcons": {
     "Android": {
       "assets": [
-        "DeltaIcons_v2.21.0.apk"
+        "DeltaIcons_v2.22.0.apk"
       ],
-      "version": "2.21.0"
+      "version": "2.22.0"
     }
   },
   "Downly": {
@@ -149,9 +157,9 @@
   "DuckDuckGo": {
     "Android": {
       "assets": [
-        "DuckDuckGo_v5.305.0.apk"
+        "DuckDuckGo_v5.306.0.apk"
       ],
-      "version": "5.305.0"
+      "version": "5.306.0"
     }
   },
   "Filee": {
@@ -254,9 +262,9 @@
   "IceravenBrowser": {
     "Android": {
       "assets": [
-        "IceravenBrowser_viceraven-2.53.1.apk"
+        "IceravenBrowser_viceraven-2.54.0.apk"
       ],
-      "version": "iceraven-2.53.1"
+      "version": "iceraven-2.54.0"
     }
   },
   "Kudu": {
@@ -397,31 +405,31 @@
   "Momogram": {
     "Android": {
       "assets": [
-        "Momogram_v13.2.2-4b55244698.apk"
+        "Momogram_v13.2.2-0e54809927.apk"
       ],
-      "version": "13.2.2-4b55244698"
+      "version": "13.2.2-0e54809927"
     }
   },
   "Mornye": {
     "Android": {
       "assets": [
-        "Mornye_v5.4.5.apk"
+        "Mornye_v5.5.1.apk"
       ],
-      "version": "5.4.5"
+      "version": "5.5.1"
     },
     "iOS": {
       "assets": [
-        "Mornye_v5.4.5_Mornye-v5.4.5-ios-unsigned.ipa"
+        "Mornye_v5.5.1_Mornye-v5.5.1-ios-unsigned.ipa"
       ],
-      "version": "5.4.5"
+      "version": "5.5.1"
     }
   },
   "Morphe_Manager": {
     "Android": {
       "assets": [
-        "Morphe_Manager_v2.8.0.apk"
+        "Morphe_Manager_v2.10.2.apk"
       ],
-      "version": "2.8.0"
+      "version": "2.10.2"
     }
   },
   "Morphe_MicroG": {
@@ -435,25 +443,25 @@
   "Morphe_YTMusic": {
     "Android": {
       "assets": [
-        "Morphe_YTMusic_v9.30.53.apk"
+        "Morphe_YTMusic_v9.35.54.apk"
       ],
-      "version": "9.30.53"
+      "version": "9.35.54"
     }
   },
   "Morphe_YouTube": {
     "Android": {
       "assets": [
-        "Morphe_YouTube_v21.30.216.apk"
+        "Morphe_YouTube_v21.35.448.apk"
       ],
-      "version": "21.30.216"
+      "version": "21.35.448"
     }
   },
   "Nekogram": {
     "Android": {
       "assets": [
-        "Nekogram_v13.2.2.apk"
+        "Nekogram_v13.4.1.apk"
       ],
-      "version": "13.2.2"
+      "version": "13.4.1"
     }
   },
   "NopeRemote": {
@@ -475,9 +483,9 @@
   "OrganicMaps": {
     "Android": {
       "assets": [
-        "OrganicMaps_v2026.11.11-39-Web.apk"
+        "OrganicMaps_v2026.12.02-5-Web.apk"
       ],
-      "version": "2026.11.11-39-Web"
+      "version": "2026.12.02-5-Web"
     }
   },
   "OuterTune": {
@@ -507,9 +515,9 @@
   "Playora": {
     "Android": {
       "assets": [
-        "Playora_v1.2.1.apk"
+        "Playora_v1.3.0.apk"
       ],
-      "version": "1.2.1"
+      "version": "1.3.0"
     }
   },
   "PrismFileExplorer": {
@@ -625,9 +633,9 @@
   "Sonora": {
     "Android": {
       "assets": [
-        "Sonora_v3.1.apk"
+        "Sonora_v3.2.apk"
       ],
-      "version": "3.1"
+      "version": "3.2"
     }
   },
   "SpeedIndicator": {
@@ -665,31 +673,31 @@
   "ThunderbirdAndroid": {
     "Android": {
       "assets": [
-        "ThunderbirdAndroid_v25.0.apk"
+        "ThunderbirdAndroid_v26.0.apk"
       ],
-      "version": "25.0"
+      "version": "26.0"
     }
   },
   "Twitter": {
     "Android": {
       "assets": [
-        "Twitter_v12.41.0-prod.01.apk"
+        "Twitter_v12.46.1-prod.01.apk"
       ],
-      "version": "12.41.0-prod.01"
+      "version": "12.46.1-prod.01"
     }
   },
   "Ventoy": {
     "Linux": {
       "assets": [
-        "Ventoy_v1.1.18_ventoy-1.1.18-linux.tar.gz"
+        "Ventoy_v1.1.19_ventoy-1.1.19-linux.tar.gz"
       ],
-      "version": "1.1.18"
+      "version": "1.1.19"
     },
     "Windows": {
       "assets": [
-        "Ventoy_v1.1.18_ventoy-1.1.18-windows.zip"
+        "Ventoy_v1.1.19_ventoy-1.1.19-windows.zip"
       ],
-      "version": "1.1.18"
+      "version": "1.1.19"
     }
   },
   "VisualCodeSpace": {
