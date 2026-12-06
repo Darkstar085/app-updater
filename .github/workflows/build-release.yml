@@ -22,7 +22,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
 
       - name: Install aapt
         run: |
@@ -86,7 +86,7 @@ jobs:
           fi
 
       - name: Upload update summary
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: app-update-summary
           path: updated-apps.txt
@@ -105,7 +105,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout latest metadata
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
         with:
           ref: main
 
@@ -113,16 +113,19 @@ jobs:
         run: python3 scripts/catalog.py
 
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload dashboard
-        uses: actions/upload-pages-artifact@v4
+        uses: actions/upload-pages-artifact@v5
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: site
 
       - name: Deploy dashboard
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
 
   notify-telegram:
     needs: [ build-release, deploy-pages ]
@@ -133,10 +136,10 @@ jobs:
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - name: Checkout app configuration
-        uses: actions/checkout@v5
+        uses: actions/checkout@v6
 
       - name: Download update summary
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: app-update-summary
 
