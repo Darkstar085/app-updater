@@ -33,9 +33,9 @@
   "Acode": {
     "Android": {
       "assets": [
-        "Acode_v1.13.8.apk"
+        "Acode_v1.13.11.apk"
       ],
-      "version": "1.13.8"
+      "version": "1.13.11"
     }
   },
   "Aegis": {
@@ -73,9 +73,9 @@
   "BreezyWeather": {
     "Android": {
       "assets": [
-        "BreezyWeather_v6.2.2_freenet.apk"
+        "BreezyWeather_v6.2.3_freenet.apk"
       ],
-      "version": "6.2.2_freenet"
+      "version": "6.2.3_freenet"
     }
   },
   "Cherrygram": {
@@ -157,34 +157,34 @@
   "DuckDuckGo": {
     "Android": {
       "assets": [
-        "DuckDuckGo_v5.307.0.apk"
+        "DuckDuckGo_v5.308.0.apk"
       ],
-      "version": "5.307.0"
+      "version": "5.308.0"
     }
   },
   "Filee": {
     "Linux": {
       "assets": [
-        "Filee_v2.6.0_Filee-2.6.0-linux-arm64.tar.gz",
-        "Filee_v2.6.0_Filee-2.6.0-linux-x64.tar.gz"
+        "Filee_v2.7.0_Filee-2.7.0-linux-arm64.tar.gz",
+        "Filee_v2.7.0_Filee-2.7.0-linux-x64.tar.gz"
       ],
-      "version": "2.6.0"
+      "version": "2.7.0"
     },
     "Windows": {
       "assets": [
-        "Filee_v2.6.0_Filee-2.6.0-win-Portable.zip",
-        "Filee_v2.6.0_Filee-2.6.0-win-Setup.exe",
-        "Filee_v2.6.0_Filee-2.6.0-win-arm64-Portable.zip",
-        "Filee_v2.6.0_Filee-2.6.0-win-arm64-Setup.exe"
+        "Filee_v2.7.0_Filee-2.7.0-win-Portable.zip",
+        "Filee_v2.7.0_Filee-2.7.0-win-Setup.exe",
+        "Filee_v2.7.0_Filee-2.7.0-win-arm64-Portable.zip",
+        "Filee_v2.7.0_Filee-2.7.0-win-arm64-Setup.exe"
       ],
-      "version": "2.6.0"
+      "version": "2.7.0"
     },
     "macOS": {
       "assets": [
-        "Filee_v2.6.0_Filee-2.6.0-osx-arm64.dmg",
-        "Filee_v2.6.0_Filee-2.6.0-osx-x64.dmg"
+        "Filee_v2.7.0_Filee-2.7.0-osx-arm64.dmg",
+        "Filee_v2.7.0_Filee-2.7.0-osx-x64.dmg"
       ],
-      "version": "2.6.0"
+      "version": "2.7.0"
     }
   },
   "Flip2DND": {
@@ -262,36 +262,36 @@
   "IceravenBrowser": {
     "Android": {
       "assets": [
-        "IceravenBrowser_viceraven-2.54.0.apk"
+        "IceravenBrowser_viceraven-2.55.0.apk"
       ],
-      "version": "iceraven-2.54.0"
+      "version": "iceraven-2.55.0"
     }
   },
   "Kudu": {
     "Linux": {
       "assets": [
-        "Kudu_v3.16.0_Kudu-3.16.0-amd64.deb",
-        "Kudu_v3.16.0_Kudu-3.16.0-arm64.deb",
-        "Kudu_v3.16.0_Kudu-arm64.AppImage",
-        "Kudu_v3.16.0_Kudu-x86_64.AppImage"
+        "Kudu_v3.17.0_Kudu-3.17.0-amd64.deb",
+        "Kudu_v3.17.0_Kudu-3.17.0-arm64.deb",
+        "Kudu_v3.17.0_Kudu-arm64.AppImage",
+        "Kudu_v3.17.0_Kudu-x86_64.AppImage"
       ],
-      "version": "3.16.0"
+      "version": "3.17.0"
     },
     "Windows": {
       "assets": [
-        "Kudu_v3.16.0_Kudu-Portable-3.16.0-arm64.exe",
-        "Kudu_v3.16.0_Kudu-Portable-3.16.0.exe",
-        "Kudu_v3.16.0_Kudu-Setup-3.16.0-arm64.exe",
-        "Kudu_v3.16.0_Kudu-Setup-3.16.0.exe"
+        "Kudu_v3.17.0_Kudu-Portable-3.17.0-arm64.exe",
+        "Kudu_v3.17.0_Kudu-Portable-3.17.0.exe",
+        "Kudu_v3.17.0_Kudu-Setup-3.17.0-arm64.exe",
+        "Kudu_v3.17.0_Kudu-Setup-3.17.0.exe"
       ],
-      "version": "3.16.0"
+      "version": "3.17.0"
     },
     "macOS": {
       "assets": [
-        "Kudu_v3.16.0_Kudu-3.16.0-arm64.dmg",
-        "Kudu_v3.16.0_Kudu-3.16.0-x64.dmg"
+        "Kudu_v3.17.0_Kudu-3.17.0-arm64.dmg",
+        "Kudu_v3.17.0_Kudu-3.17.0-x64.dmg"
       ],
-      "version": "3.16.0"
+      "version": "3.17.0"
     }
   },
   "LTECleanerFOSS": {
@@ -365,33 +365,33 @@
   "MicroG_RE": {
     "Android": {
       "assets": [
-        "MicroG_RE_v7.6.1.apk"
+        "MicroG_RE_v7.6.2.apk"
       ],
-      "version": "7.6.1"
+      "version": "7.6.2"
     }
   },
   "MisterDownloadManager": {
     "Linux": {
       "assets": [
-        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-linux-x86_64.AppImage",
-        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-linux-x86_64.deb",
-        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-linux-x86_64.rpm"
+        "MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-linux-x86_64.AppImage",
+        "MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-linux-x86_64.deb",
+        "MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-linux-x86_64.rpm"
       ],
-      "version": "0.5.2"
+      "version": "0.6.1"
     },
     "Windows": {
       "assets": [
-        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-portable.zip",
-        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-setup.exe"
+        "MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-portable.zip",
+        "MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-setup.exe"
       ],
-      "version": "0.5.2"
+      "version": "0.6.1"
     },
     "macOS": {
       "assets": [
-        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-macos-arm64-experimental.dmg",
-        "MisterDownloadManager_v0.5.2_MisterDownloadManager-0.5.2-macos-x86_64-experimental.dmg"
+        "MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-macos-arm64.dmg",
+        "MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-macos-x86_64.dmg"
       ],
-      "version": "0.5.2"
+      "version": "0.6.1"
     }
   },
   "MoeList": {
@@ -413,15 +413,15 @@
   "Mornye": {
     "Android": {
       "assets": [
-        "Mornye_v5.5.1.apk"
+        "Mornye_v5.5.5.apk"
       ],
-      "version": "5.5.1"
+      "version": "5.5.5"
     },
     "iOS": {
       "assets": [
-        "Mornye_v5.5.1_Mornye-v5.5.1-ios-unsigned.ipa"
+        "Mornye_v5.5.5_Mornye-v5.5.5-ios-unsigned.ipa"
       ],
-      "version": "5.5.1"
+      "version": "5.5.5"
     }
   },
   "Morphe_Manager": {
@@ -435,9 +435,9 @@
   "Morphe_MicroG": {
     "Android": {
       "assets": [
-        "Morphe_MicroG_v7.6.1.apk"
+        "Morphe_MicroG_v7.6.2.apk"
       ],
-      "version": "7.6.1"
+      "version": "7.6.2"
     }
   },
   "Morphe_YTMusic": {
@@ -515,9 +515,9 @@
   "Playora": {
     "Android": {
       "assets": [
-        "Playora_v1.3.0.apk"
+        "Playora_v1.4.0.apk"
       ],
-      "version": "1.3.0"
+      "version": "1.4.0"
     }
   },
   "PrismFileExplorer": {
@@ -553,9 +553,9 @@
   "ReFra": {
     "Android": {
       "assets": [
-        "ReFra_v5.2.2.apk"
+        "ReFra_v6.0.0.apk"
       ],
-      "version": "5.2.2"
+      "version": "6.0.0"
     }
   },
   "Recordly": {
@@ -606,28 +606,28 @@
   "SimpMusic": {
     "Android": {
       "assets": [
-        "SimpMusic_v2.8.0.apk"
+        "SimpMusic_v2.9.0.apk"
       ],
-      "version": "2.8.0"
+      "version": "2.9.0"
     },
     "Linux": {
       "assets": [
-        "SimpMusic_v2.8.0_SimpMusic-x86_64.AppImage"
+        "SimpMusic_v2.9.0_SimpMusic-x86_64.AppImage"
       ],
-      "version": "2.8.0"
+      "version": "2.9.0"
     },
     "Windows": {
       "assets": [
-        "SimpMusic_v2.8.0_SimpMusic-Windows-installer.zip"
+        "SimpMusic_v2.9.0_SimpMusic-Windows-installer.zip"
       ],
-      "version": "2.8.0"
+      "version": "2.9.0"
     },
     "macOS": {
       "assets": [
-        "SimpMusic_v2.8.0_SimpMusic-2.8.0-mac-aarch64.dmg",
-        "SimpMusic_v2.8.0_SimpMusic-2.8.0-mac-amd64.dmg"
+        "SimpMusic_v2.9.0_SimpMusic-2.9.0-mac-aarch64.dmg",
+        "SimpMusic_v2.9.0_SimpMusic-2.9.0-mac-amd64.dmg"
       ],
-      "version": "2.8.0"
+      "version": "2.9.0"
     }
   },
   "Sonora": {
@@ -673,9 +673,9 @@
   "ThunderbirdAndroid": {
     "Android": {
       "assets": [
-        "ThunderbirdAndroid_v26.0.apk"
+        "ThunderbirdAndroid_v26.1.apk"
       ],
-      "version": "26.0"
+      "version": "26.1"
     }
   },
   "Twitter": {
@@ -711,9 +711,9 @@
   "Wallora": {
     "Android": {
       "assets": [
-        "Wallora_v2.0.apk"
+        "Wallora_v3.0.apk"
       ],
-      "version": "2.0"
+      "version": "3.0"
     }
   },
   "WeatherMaster": {

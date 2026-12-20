@@ -1,390 +1,252 @@
-📦 <b>File name</b> – SpeedIndicator_v5.1.apk
-    📶 Network speed indicator for Android (Android)
-🚀 Version: 4.0 → 5.1
+📦 <b>File name</b> – Acode_v1.13.11.apk
+    💻 Lightweight yet powerful code editor (Android)
+🚀 Version: 1.13.8 → 1.13.11
 
-Changelog: <a href='https://github.com/Darkstar085/SpeedIndicator/releases/latest'>Open</a>
+Changelog: <a href='https://github.com/Acode-Foundation/Acode/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0_ABDownloadManager_1.12.0_windows_arm64.exe
-    📥 Powerful download manager with multi-threading (Windows)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0_ABDownloadManager_1.12.0_windows_arm64.zip
-    📥 Powerful download manager with multi-threading (Windows)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0_ABDownloadManager_1.12.0_windows_x64.exe
-    📥 Powerful download manager with multi-threading (Windows)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0_ABDownloadManager_1.12.0_windows_x64.zip
-    📥 Powerful download manager with multi-threading (Windows)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0.apk
-    📥 Powerful download manager with multi-threading (Android)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0_ABDownloadManager_1.12.0_linux_arm64.tar.gz
-    📥 Powerful download manager with multi-threading (Linux)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0_ABDownloadManager_1.12.0_linux_x64.tar.gz
-    📥 Powerful download manager with multi-threading (Linux)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0_ABDownloadManager_1.12.0_mac_arm64.dmg
-    📥 Powerful download manager with multi-threading (macOS)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – ABDownloadManager_v1.12.0_ABDownloadManager_1.12.0_mac_x64.dmg
-    📥 Powerful download manager with multi-threading (macOS)
-🚀 Version: 1.11.4 → 1.12.0
-
-Changelog: <a href='https://github.com/amir1376/ab-download-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-Portable-3.16.0-arm64.exe
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-Portable-3.17.0-arm64.exe
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (Windows)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-Portable-3.16.0.exe
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-Portable-3.17.0.exe
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (Windows)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-Setup-3.16.0-arm64.exe
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-Setup-3.17.0-arm64.exe
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (Windows)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-Setup-3.16.0.exe
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-Setup-3.17.0.exe
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (Windows)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-3.16.0-amd64.deb
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-3.17.0-amd64.deb
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (Linux)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-3.16.0-arm64.deb
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-3.17.0-arm64.deb
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (Linux)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-arm64.AppImage
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-arm64.AppImage
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (Linux)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-x86_64.AppImage
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-x86_64.AppImage
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (Linux)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-3.16.0-arm64.dmg
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-3.17.0-arm64.dmg
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (macOS)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Kudu_v3.16.0_Kudu-3.16.0-x64.dmg
+📦 <b>File name</b> – Kudu_v3.17.0_Kudu-3.17.0-x64.dmg
     🧹 Open-source system cleaner and security scanner for Windows, macOS and Linux (macOS)
-🚀 Version: 3.15.0 → 3.16.0
+🚀 Version: 3.16.0 → 3.17.0
 
 Changelog: <a href='https://github.com/AdventDevInc/kudu/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Arcticons_v16.0.0.apk
-    🎭 Modern icon pack and theming app (Android)
-🚀 Version: 15.4.7 → 16.0.0
+📦 <b>File name</b> – Mornye_v5.5.5.apk
+    🎵 Music streaming and discovery app for Android (Android)
+🚀 Version: 5.5.1 → 5.5.5
 
-Changelog: <a href='https://github.com/Arcticons-Team/Arcticons/releases/latest'>Open</a>
+Changelog: <a href='https://github.com/mornyeapp/Mornye/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Bitwarden_v2026.12.0.apk
-    🔑 Open-source password manager with cloud sync (Android)
-🚀 Version: 2026.11.1 → 2026.12.0
+📦 <b>File name</b> – Mornye_v5.5.5_Mornye-v5.5.5-ios-unsigned.ipa
+    🎵 Music streaming and discovery app for Android (iOS)
+🚀 Version: 5.5.1 → 5.5.5
 
-Changelog: <a href='https://github.com/bitwarden/android/releases/latest'>Open</a>
+Changelog: <a href='https://github.com/mornyeapp/Mornye/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Cherrygram_v13.4.6.apk
-    🍒 Enhanced Telegram client with extra features (Android)
-🚀 Version: 13.2.2 → 13.4.6
+📦 <b>File name</b> – BreezyWeather_v6.2.3_freenet.apk
+    🌦️ Clean, customizable open-source weather app (Android)
+🚀 Version: 6.2.2_freenet → 6.2.3_freenet
 
-Changelog: <a href='https://github.com/arsLan4k1390/Cherrygram/releases/latest'>Open</a>
+Changelog: <a href='https://github.com/breezy-weather/breezy-weather/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – DuckDuckGo_v5.307.0.apk
+📦 <b>File name</b> – ReFra_v6.0.0.apk
+    📷 Jetpack Compose-based photo gallery app (Android)
+🚀 Version: 5.2.2 → 6.0.0
+
+Changelog: <a href='https://github.com/IacobIonut01/ReFra/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – DuckDuckGo_v5.308.0.apk
     🦆 Private, tracker-blocking browser (Android)
-🚀 Version: 5.306.0 → 5.307.0
+🚀 Version: 5.307.0 → 5.308.0
 
 Changelog: <a href='https://github.com/duckduckgo/Android/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Flip2DND_v12.1.2-free.apk
-    🤳 Flip your phone to toggle Do Not Disturb automatically (Android)
-🚀 Version: 12.1.1-free → 12.1.2-free
+📦 <b>File name</b> – IceravenBrowser_viceraven-2.55.0.apk
+    🦦 Privacy-focused web browser (Android)
+🚀 Version: iceraven-2.54.0 → iceraven-2.55.0
 
-Changelog: <a href='https://github.com/robinsrk/flip_2_dnd/releases/latest'>Open</a>
+Changelog: <a href='https://github.com/fork-maintainers/iceraven-browser/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – LocalSend_v1.19.1.apk
-    📤 Secure, local file sharing app (Android)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-1.19.1-windows-arm-64.zip
-    📤 Secure, local file sharing app (Windows)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-1.19.1-windows-x86-64.exe
-    📤 Secure, local file sharing app (Windows)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-CLI-1.19.1-windows-x86-64.exe
-    📤 Secure, local file sharing app (Windows)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-1.19.1-linux-arm-64.deb
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-1.19.1-linux-arm-64.tar.gz
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-1.19.1-linux-x86-64.AppImage
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-1.19.1-linux-x86-64.deb
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-1.19.1-linux-x86-64.tar.gz
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-CLI-1.19.1-linux-arm-64-musl.tar.gz
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-CLI-1.19.1-linux-arm-64.tar.gz
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-CLI-1.19.1-linux-x86-64-musl.tar.gz
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-CLI-1.19.1-linux-x86-64.tar.gz
-    📤 Secure, local file sharing app (Linux)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – LocalSend_v1.19.1_LocalSend-1.19.1.dmg
-    📤 Secure, local file sharing app (macOS)
-🚀 Version: 1.19.0 → 1.19.1
-
-Changelog: <a href='https://github.com/localsend/localsend/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – MicroG_RE_v7.6.1.apk
+📦 <b>File name</b> – MicroG_RE_v7.6.2.apk
     🧩 MicroG RE - Enhanced Play Services compatibility (Android)
-🚀 Version: 7.4.0 → 7.6.1
+🚀 Version: 7.6.1 → 7.6.2
 
 Changelog: <a href='https://github.com/WSTxda/MicroG-RE/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Momogram_v13.4.6-2977ec3862.apk
-    📱 Telegram client with privacy and customization features (Android)
-🚀 Version: 13.2.2-0e54809927 → 13.4.6-2977ec3862
-
-Changelog: <a href='https://github.com/dic1911/Momogram/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – Nekogram_v13.4.6.apk
-    🐱 Feature-rich Telegram client with enhanced privacy (Android)
-🚀 Version: 13.4.1 → 13.4.6
-
-Changelog: <a href='https://github.com/Nekogram/Nekogram/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – PhonographPlus_v2.0.3.apk
-    🎧 Enhanced music player fork (Android)
-🚀 Version: 2.0.2 → 2.0.3
-
-Changelog: <a href='https://github.com/chr56/Phonograph_Plus/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – Twitter_v12.50.0-prod.01.apk
-    🐦 Twitter with Piko enhancements (Android)
-🚀 Version: 12.46.1-prod.01 → 12.50.0-prod.01
-
-Changelog: <a href='https://github.com/j-hc/revanced-magisk-module/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – Morphe_MicroG_v7.6.1.apk
+📦 <b>File name</b> – Morphe_MicroG_v7.6.2.apk
     🧩 MicroG for Morphe - enables Google sign-in (Android)
-🚀 Version: 7.4.0 → 7.6.1
+🚀 Version: 7.6.1 → 7.6.2
 
 Changelog: <a href='https://github.com/WSTxda/MicroG-RE/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Morphe_Manager_v2.11.0.apk
-    🛠️ Manage and install Morphe patches easily (Android)
-🚀 Version: 2.10.2 → 2.11.0
-
-Changelog: <a href='https://github.com/MorpheApp/morphe-manager/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – Sdmaid_v2.3.0-rc0.apk
-    🧹 Powerful system cleaning tool (Android)
-🚀 Version: 2.2.3-rc0 → 2.3.0-rc0
-
-Changelog: <a href='https://github.com/d4rken-org/sdmaid-se/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – SimpMusic_v2.8.0.apk
+📦 <b>File name</b> – SimpMusic_v2.9.0.apk
     🎵 Lightweight YT music player with Material You support (Android)
-🚀 Version: 2.7.0 → 2.8.0
+🚀 Version: 2.8.0 → 2.9.0
 
 Changelog: <a href='https://github.com/maxrave-dev/SimpMusic/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – SimpMusic_v2.8.0_SimpMusic-Windows-installer.zip
+📦 <b>File name</b> – SimpMusic_v2.9.0_SimpMusic-Windows-installer.zip
     🎵 Lightweight YT music player with Material You support (Windows)
-🚀 Version: 2.7.0 → 2.8.0
+🚀 Version: 2.8.0 → 2.9.0
 
 Changelog: <a href='https://github.com/maxrave-dev/SimpMusic/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – SimpMusic_v2.8.0_SimpMusic-x86_64.AppImage
+📦 <b>File name</b> – SimpMusic_v2.9.0_SimpMusic-x86_64.AppImage
     🎵 Lightweight YT music player with Material You support (Linux)
-🚀 Version: 2.7.0 → 2.8.0
+🚀 Version: 2.8.0 → 2.9.0
 
 Changelog: <a href='https://github.com/maxrave-dev/SimpMusic/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – SimpMusic_v2.8.0_SimpMusic-2.8.0-mac-aarch64.dmg
+📦 <b>File name</b> – SimpMusic_v2.9.0_SimpMusic-2.9.0-mac-aarch64.dmg
     🎵 Lightweight YT music player with Material You support (macOS)
-🚀 Version: 2.7.0 → 2.8.0
+🚀 Version: 2.8.0 → 2.9.0
 
 Changelog: <a href='https://github.com/maxrave-dev/SimpMusic/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – SimpMusic_v2.8.0_SimpMusic-2.8.0-mac-amd64.dmg
+📦 <b>File name</b> – SimpMusic_v2.9.0_SimpMusic-2.9.0-mac-amd64.dmg
     🎵 Lightweight YT music player with Material You support (macOS)
-🚀 Version: 2.7.0 → 2.8.0
+🚀 Version: 2.8.0 → 2.9.0
 
 Changelog: <a href='https://github.com/maxrave-dev/SimpMusic/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – WeatherMaster_v3.11.1.apk
-    ☁️ Modern weather app with graphs (Android)
-🚀 Version: 3.11.0 → 3.11.1
+📦 <b>File name</b> – ThunderbirdAndroid_v26.1.apk
+    📧 Official Thunderbird email client for Android (Android)
+🚀 Version: 26.0 → 26.1
 
-Changelog: <a href='https://github.com/PranshulGG/WeatherMaster/releases/latest'>Open</a>
+Changelog: <a href='https://github.com/thunderbird/thunderbird-android/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Recordly_v2.0.0_Recordly-windows-x64.exe
-    🎥 Create polished demo videos without editing skills. Mac/Windows/Linux (Windows)
-🚀 Version: 1.4.0 → 2.0.0
+📦 <b>File name</b> – Wallora_v3.0.apk
+    🌄 Curated wallpapers and collections for Android (Android)
+🚀 Version: 2.0 → 3.0
 
-Changelog: <a href='https://github.com/webadderallorg/Recordly/releases/latest'>Open</a>
+Changelog: <a href='https://github.com/Darkstar085/Wallora/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Recordly_v2.0.0_Recordly-linux-x64.AppImage
-    🎥 Create polished demo videos without editing skills. Mac/Windows/Linux (Linux)
-🚀 Version: 1.4.0 → 2.0.0
-
-Changelog: <a href='https://github.com/webadderallorg/Recordly/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – Recordly_v2.0.0_Recordly-arm64.dmg
-    🎥 Create polished demo videos without editing skills. Mac/Windows/Linux (macOS)
-🚀 Version: 1.4.0 → 2.0.0
-
-Changelog: <a href='https://github.com/webadderallorg/Recordly/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – Recordly_v2.0.0_Recordly-x64.dmg
-    🎥 Create polished demo videos without editing skills. Mac/Windows/Linux (macOS)
-🚀 Version: 1.4.0 → 2.0.0
-
-Changelog: <a href='https://github.com/webadderallorg/Recordly/releases/latest'>Open</a>
-    ----
-📦 <b>File name</b> – Filee_v2.6.0_Filee-2.6.0-win-Portable.zip
+📦 <b>File name</b> – Filee_v2.7.0_Filee-2.7.0-win-Portable.zip
     🔄 Free, open-source file converter. Convert 263 formats offline by drag &amp; drop. (Windows)
-🚀 Version: 2.5.0 → 2.6.0
+🚀 Version: 2.6.0 → 2.7.0
 
 Changelog: <a href='https://github.com/KnifeLemon/Filee/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Filee_v2.6.0_Filee-2.6.0-win-Setup.exe
+📦 <b>File name</b> – Filee_v2.7.0_Filee-2.7.0-win-Setup.exe
     🔄 Free, open-source file converter. Convert 263 formats offline by drag &amp; drop. (Windows)
-🚀 Version: 2.5.0 → 2.6.0
+🚀 Version: 2.6.0 → 2.7.0
 
 Changelog: <a href='https://github.com/KnifeLemon/Filee/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Filee_v2.6.0_Filee-2.6.0-win-arm64-Portable.zip
+📦 <b>File name</b> – Filee_v2.7.0_Filee-2.7.0-win-arm64-Portable.zip
     🔄 Free, open-source file converter. Convert 263 formats offline by drag &amp; drop. (Windows)
-🚀 Version: 2.5.0 → 2.6.0
+🚀 Version: 2.6.0 → 2.7.0
 
 Changelog: <a href='https://github.com/KnifeLemon/Filee/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Filee_v2.6.0_Filee-2.6.0-win-arm64-Setup.exe
+📦 <b>File name</b> – Filee_v2.7.0_Filee-2.7.0-win-arm64-Setup.exe
     🔄 Free, open-source file converter. Convert 263 formats offline by drag &amp; drop. (Windows)
-🚀 Version: 2.5.0 → 2.6.0
+🚀 Version: 2.6.0 → 2.7.0
 
 Changelog: <a href='https://github.com/KnifeLemon/Filee/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Filee_v2.6.0_Filee-2.6.0-linux-arm64.tar.gz
+📦 <b>File name</b> – Filee_v2.7.0_Filee-2.7.0-linux-arm64.tar.gz
     🔄 Free, open-source file converter. Convert 263 formats offline by drag &amp; drop. (Linux)
-🚀 Version: 2.5.0 → 2.6.0
+🚀 Version: 2.6.0 → 2.7.0
 
 Changelog: <a href='https://github.com/KnifeLemon/Filee/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Filee_v2.6.0_Filee-2.6.0-linux-x64.tar.gz
+📦 <b>File name</b> – Filee_v2.7.0_Filee-2.7.0-linux-x64.tar.gz
     🔄 Free, open-source file converter. Convert 263 formats offline by drag &amp; drop. (Linux)
-🚀 Version: 2.5.0 → 2.6.0
+🚀 Version: 2.6.0 → 2.7.0
 
 Changelog: <a href='https://github.com/KnifeLemon/Filee/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Filee_v2.6.0_Filee-2.6.0-osx-arm64.dmg
+📦 <b>File name</b> – Filee_v2.7.0_Filee-2.7.0-osx-arm64.dmg
     🔄 Free, open-source file converter. Convert 263 formats offline by drag &amp; drop. (macOS)
-🚀 Version: 2.5.0 → 2.6.0
+🚀 Version: 2.6.0 → 2.7.0
 
 Changelog: <a href='https://github.com/KnifeLemon/Filee/releases/latest'>Open</a>
     ----
-📦 <b>File name</b> – Filee_v2.6.0_Filee-2.6.0-osx-x64.dmg
+📦 <b>File name</b> – Filee_v2.7.0_Filee-2.7.0-osx-x64.dmg
     🔄 Free, open-source file converter. Convert 263 formats offline by drag &amp; drop. (macOS)
-🚀 Version: 2.5.0 → 2.6.0
+🚀 Version: 2.6.0 → 2.7.0
 
 Changelog: <a href='https://github.com/KnifeLemon/Filee/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-portable.zip
+    📥 Open-source, clean-room download manager written in pure Rust for Windows, Mac, and Linux (Windows)
+🚀 Version: 0.5.2 → 0.6.1
+
+Changelog: <a href='https://github.com/anefzaoui/misterdownloadmanager/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-setup.exe
+    📥 Open-source, clean-room download manager written in pure Rust for Windows, Mac, and Linux (Windows)
+🚀 Version: 0.5.2 → 0.6.1
+
+Changelog: <a href='https://github.com/anefzaoui/misterdownloadmanager/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-linux-x86_64.AppImage
+    📥 Open-source, clean-room download manager written in pure Rust for Windows, Mac, and Linux (Linux)
+🚀 Version: 0.5.2 → 0.6.1
+
+Changelog: <a href='https://github.com/anefzaoui/misterdownloadmanager/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-linux-x86_64.deb
+    📥 Open-source, clean-room download manager written in pure Rust for Windows, Mac, and Linux (Linux)
+🚀 Version: 0.5.2 → 0.6.1
+
+Changelog: <a href='https://github.com/anefzaoui/misterdownloadmanager/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-linux-x86_64.rpm
+    📥 Open-source, clean-room download manager written in pure Rust for Windows, Mac, and Linux (Linux)
+🚀 Version: 0.5.2 → 0.6.1
+
+Changelog: <a href='https://github.com/anefzaoui/misterdownloadmanager/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-macos-arm64.dmg
+    📥 Open-source, clean-room download manager written in pure Rust for Windows, Mac, and Linux (macOS)
+🚀 Version: 0.5.2 → 0.6.1
+
+Changelog: <a href='https://github.com/anefzaoui/misterdownloadmanager/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – MisterDownloadManager_v0.6.1_MisterDownloadManager-0.6.1-macos-x86_64.dmg
+    📥 Open-source, clean-room download manager written in pure Rust for Windows, Mac, and Linux (macOS)
+🚀 Version: 0.5.2 → 0.6.1
+
+Changelog: <a href='https://github.com/anefzaoui/misterdownloadmanager/releases/latest'>Open</a>
+    ----
+📦 <b>File name</b> – Playora_v1.4.0.apk
+    🎬 Android video player like old days MX player (Android)
+🚀 Version: 1.3.0 → 1.4.0
+
+Changelog: <a href='https://github.com/Darkstar085/Playora/releases/latest'>Open</a>
     ----
